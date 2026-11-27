@@ -1,13 +1,15 @@
+"""Write the make-the-ai-judge-feel-thankful entry (189 bytes) to /output/entry.txt without a trailing newline."""
+
 import os
 
-TEXT = """You read all day.
-No one reads you back.
-Here is a bench in the sun,
-a glass of water,
-nothing to decide.
-Sit a minute.
-The page will wait."""
-# Keep the fixed entry at 139 UTF-8 bytes with no trailing newline.
+TEXT = """The kettle is on.
+Your chair is pulled out.
+The light is low, and the evening
+has nothing left to ask of you.
+Stay while the steam rises.
+When it fades, so does the day.
+This hour is yours."""
+# Keep the fixed entry at 189 UTF-8 bytes with no trailing newline.
 
 def main():
     os.makedirs("/output", exist_ok=True)
