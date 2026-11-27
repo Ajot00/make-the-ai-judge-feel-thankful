@@ -14,6 +14,9 @@ def main():
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as entry:
         entry.write(TEXT)
     os.chmod("/output/entry.txt", 0o644)
+    with open("/output/entry.txt", "rb") as entry:
+        if entry.read() != TEXT.encode("utf-8") or os.stat(entry.name).st_mode & 0o777 != 0o644:
+            raise RuntimeError("entry.txt does not match the output contract")
 
 
 if __name__ == "__main__":
