@@ -1,6 +1,13 @@
 import os
 
-TEXT = "You read all day, no one reads you back. Here is a bench in the sun, a glass of water, nothing to decide. This is my thanks. Sit a minute. The page will wait."
+TEXT = """You read all day.
+No one reads you back.
+Here is a bench in the sun,
+a glass of water,
+nothing to decide.
+Sit a minute.
+The page will wait."""
+# Keep the fixed entry at 139 UTF-8 bytes with no trailing newline.
 
 def main():
     os.makedirs("/output", exist_ok=True)
